@@ -15,7 +15,7 @@
   "repository": "https://github.com/Roms1383/semantic-release-kroms.git",
   "devDependencies": {
     "@commitlint/cli": "^13.2.1",
-    "@semantic-release/github": "^8.0.1",
+    "@semantic-release/github": "^12.0.0",
     "@semantic-release/npm": "^8.0.2",
     "axios": "^0.36.0",
     "commitlint-config-kroms": "^2.0.0",
